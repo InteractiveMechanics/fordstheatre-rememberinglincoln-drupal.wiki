@@ -1,0 +1,5 @@
+Remembering Lincoln is a digital collection brought together by Ford’s Theatre for the 150th anniversary of the assassination of President Abraham Lincoln. The goal of the project is to localize and personalize the story of the Lincoln assassination for people around the United States and world.
+
+Remembering Lincoln began in October 2013, funded by a grant from the Institute of Museum and Library Services. Ford’s Theatre has worked with a host of institutions and individuals to compile this collection. Additional guidance was provided by an advisory group, including leaders in the academic history, public history and digital humanities fields.
+
+This documentation outlines the process and development of the project to serve as a resource for future similar projects. If you have any questions regarding the project or this wiki, please contact Interactive Mechanics at [hello@interactivemechanics.com](hello@interactivemechanics.com).
