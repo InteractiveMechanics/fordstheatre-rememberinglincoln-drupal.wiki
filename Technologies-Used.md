@@ -8,4 +8,5 @@ We used online free, open source web technology for Remembering Lincoln. In addi
 * Featherlight.js
 * Bootstrap (v3.3.2)
 
+## Sass & Styling
 Sass was used for CSS preprocessing, which allowed us to keep styling clean and organized. Additionally, we used [Adobe Typekit](https://typekit.com/) for commercial fonts: Myriad Pro and Minion Pro.
